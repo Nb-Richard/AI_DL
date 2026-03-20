@@ -15,10 +15,10 @@ results = {}
 
 for lr in learning_rates:
     print(f"\nTesting learning rate: {lr}")
-    model = MLP(layers=[2, 16, 16, 3], activation="relu", lr=lr, task="multiclass")
+    model = MLPClassifier(hidden_layer_sizes=(2, 16, 16, 3), activation="relu", learning_rate_init=lr, max_iter=100)
 
     start = time.time()
-    losses = model.fit(X_train, y_train, epochs=100, verbose=False)
+    losses = model.fit(X_train, y_train)
     duration = time.time() - start
 
     y_pred = model.predict(X_test)
