@@ -1,4 +1,4 @@
-from mlp_setup import MLP, X_train, X_test, y_train, y_test_labels
+from sklearn.neural_network import MLPClassifier, X_train, X_test, y_train, y_test_labels
 import matplotlib.pyplot as plt
 import time
 
@@ -15,7 +15,7 @@ results = {}
 
 for act in activations:
     print(f"\nTesting activation: {act}")
-    model = MLP(layers=[2, 16, 16, 3], activation=act, lr=0.05, task="multiclass")
+    model = MLPClassifier(layers=[2, 16, 16, 3], activation=act, lr=0.05, task="multiclass")
 
     start = time.time()
     losses = model.fit(X_train, y_train, epochs=100, verbose=False)
