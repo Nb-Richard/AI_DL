@@ -1,4 +1,4 @@
-from mlp_setup import MLP, X_train, X_test, y_train, y_test_labels
+from sklearn.neural_network import MLPClassifier, X_train, X_test, y_train, y_test_labels
 import matplotlib.pyplot as plt
 import time
 
@@ -18,7 +18,7 @@ results = {}
 
 for arch in architectures:
     print(f"\nTesting architecture: {arch}")
-    model = MLP(layers=arch, activation="relu", lr=0.05, task="multiclass")
+    model = MLPClassifier(hidden_layer_sizes=tuple(arch), activation="relu", learning_rate_init=0.05, max_iter=100)
 
     start = time.time()
     losses = model.fit(X_train, y_train, epochs=100, verbose=False)
