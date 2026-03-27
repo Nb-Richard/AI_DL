@@ -206,3 +206,7 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 Dataset/~$Dataset_clean.xlsx
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
