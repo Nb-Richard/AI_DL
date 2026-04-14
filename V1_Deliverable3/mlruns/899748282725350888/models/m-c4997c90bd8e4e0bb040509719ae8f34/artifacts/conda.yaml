@@ -1,0 +1,11 @@
+channels:
+- conda-forge
+dependencies:
+- python=3.13.12
+- pip<=25.3
+- pip:
+  - mlflow==3.11.1
+  - keras==3.13.2
+  - numpy==2.4.3
+  - tensorflow==2.21.0
+name: mlflow-env
