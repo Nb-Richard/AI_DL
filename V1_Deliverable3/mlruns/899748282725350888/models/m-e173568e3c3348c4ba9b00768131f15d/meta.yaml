@@ -1,0 +1,10 @@
+artifact_location: file:///c:\Users\ACER NITRO GAMING\Documents\My Master\Deep learning\Project\Deep-Learning-Block\Deliverable2\mlruns/899748282725350888/models/m-e173568e3c3348c4ba9b00768131f15d/artifacts
+creation_timestamp: 1776262232259
+experiment_id: '899748282725350888'
+last_updated_timestamp: 1776262251720
+model_id: m-e173568e3c3348c4ba9b00768131f15d
+model_type: null
+name: model
+source_run_id: c87aed1e7475495990fb21a017c78f34
+status: 2
+status_message: null

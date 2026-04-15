@@ -1,0 +1,27 @@
+artifact_path: file:///c:\Users\ACER NITRO GAMING\Documents\My Master\Deep learning\Project\Deep-Learning-Block\Deliverable2\mlruns/899748282725350888/models/m-e173568e3c3348c4ba9b00768131f15d/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.13.2
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.13.12
+is_signature_from_type_hint: false
+mlflow_version: 3.11.1
+model_id: m-e173568e3c3348c4ba9b00768131f15d
+model_size_bytes: 81605
+model_uuid: m-e173568e3c3348c4ba9b00768131f15d
+prompts: null
+run_id: c87aed1e7475495990fb21a017c78f34
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1, 16]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-04-15 14:10:43.679884'
